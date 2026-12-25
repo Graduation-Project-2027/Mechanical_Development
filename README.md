@@ -1,50 +1,24 @@
-# AGV Graduation Project · Part 1: Mechanical & Cross-functional Prep
+# Mechanical Development
 
-Mechanical design, manufacturing and the mechanical preparation for the electrical and software teams (CAD, URDF, mounting points). Part 1 deadline: **Nov 15, 2026**. Electrical (Part 2) and Software (Part 3) will be added later.
+Mechanical design files for the graduation project's autonomous mobile robot (AMR). This repository brings together the chassis, drive layout, lifting mechanism, enclosure, and integrated assembly.
 
-📋 **Task board (deadlines, who works on what, timeline):** https://salehnassar.github.io/agv-task-portal/
+![Isometric view of the robot assembly](Images/fullassembly%20for%20the%20chassis%20iso.png)
 
-## Rules
+## Repository contents
 
-- **Phases run in order: A → B → C → D.** A phase starts only when the previous phase is 100% complete. Tasks inside a phase run in parallel.
-- **Phase D starts after the mechanical work**; its tasks will be added later.
-- **Document the same day.** Open your task on the portal → **Upload to my task folder** → commit. Update the task README (pencil icon).
-- **Commit messages:** `Task N: what you did`. When a task is finished, include **`Closes Task N`** and the board moves it to Done automatically.
-- Web upload max 25 MB per file; bigger CAD → GitHub Desktop (max 100 MB) or a STEP export.
+| Folder | Contents |
+| --- | --- |
+| [CAD/LEVERAGE - Main](CAD/LEVERAGE%20-%20Main/) | Integrated robot assembly and its components. Start with [`[A] LEVERAGE.SLDASM`](CAD/LEVERAGE%20-%20Main/%5BA%5D%20LEVERAGE.SLDASM). |
+| [CAD/01_chassis-cad](CAD/01_chassis-cad/) | Chassis models, screenshots, component list, and indexing guide. |
+| [CAD/02_wheel-diameter-calcs](CAD/02_wheel-diameter-calcs/) | Wheel layout calculations, drawings, and calculator files. |
+| [CAD/03_lift-cad-dfm](CAD/03_lift-cad-dfm/) | Scissor lift models, bill of materials, and design-for-manufacturing work. |
+| [CAD/04_sheet-metal-cover](CAD/04_sheet-metal-cover/) | Enclosure and sheet-metal models and drawings. |
+| [Images](Images/) | Assembly images and the mechanical design document source (`main.tex`). |
 
-<!-- PLAN:START -->
-## 📋 Current plan
+## Working with the files
 
-_Synced from the [task portal](https://salehnassar.github.io/agv-task-portal/) · Thu Oct 15, 02:07 (Cairo time). Dates and people are edited on the portal, not here._
+Open the `.SLDASM`, `.SLDPRT`, and `.SLDDRW` files in SOLIDWORKS. Keep the assembly and its component files together so their references can be resolved. Other formats, including STEP and spreadsheets, are provided where applicable.
 
-### Phase A · Design — ▶ Active · Tue Oct 6 → Wed Oct 14
+The [mechanical design document source](Images/main.tex) gives more detail about the architecture. It contains placeholders and items marked for verification, so those details should be checked before being treated as final specifications.
 
-| Task | People (owner first) | Needed | Start | Deadline | Status |
-|---|---|---|---|---|---|
-| [Task 1: Chassis CAD](Phase-A_design/01_chassis-cad/) | **Yasmin Mohamed**, Basmala Mohamed | 2 | Tue Oct 6 | **Fri Oct 9** | ⬜ To Do · ⚠️ overdue |
-| [Task 2: Wheel alignment calculations to choose the diameter of the wheels used](Phase-A_design/02_wheel-diameter-calcs/) | **Saleh Nassar** | 1 | Tue Oct 6 | **Thu Oct 8** | ⬜ To Do · ⚠️ overdue |
-| [Task 3: Lifting mechanism CAD edits (Design for Manufacturing)](Phase-A_design/03_lift-cad-dfm/) | **Ahmed Loay**, Omar Farahat | 2 | Mon Oct 12 | **Wed Oct 14** | ⬜ To Do · ⚠️ overdue |
-| [Task 4: Sheet metal cover CAD](Phase-A_design/04_sheet-metal-cover/) | **Ahmed Ismail** | 1 | Tue Oct 6 | **Fri Oct 9** | ⬜ To Do · ⚠️ overdue |
-
-### Phase B · Integration & Analysis — 🔒 Starts when Phase A is 100% done · Thu Oct 15 → Sun Oct 25
-
-| Task | People (owner first) | Needed | Start | Deadline | Status |
-|---|---|---|---|---|---|
-| [Task 5: Chassis with mechanism assembly](Phase-B_integration-and-analysis/05_chassis-mechanism-assembly/) | **Nada Mostafa** | 1 | Thu Oct 15 | **Mon Oct 19** | 🔒 Waiting |
-| [Task 6: Chassis stress analysis](Phase-B_integration-and-analysis/06_chassis-stress-analysis/) | **Nadine Elframawy** | 1 | Thu Oct 15 | **Sun Oct 25** | 🔒 Waiting |
-| [Task 7: Mechanisms' modal analysis](Phase-B_integration-and-analysis/07_mechanism-modal-analysis/) | **Basant Salah** | 1 | Thu Oct 15 | **Sun Oct 25** | 🔒 Waiting |
-| [Task 8: Purchase list (Al extrusion, Bearing, Wheels, Hoverboard motors)](Phase-B_integration-and-analysis/08_purchase-list/) | **Youssef Wahba** | 1 | Thu Oct 15 | **Thu Oct 22** | 🔒 Waiting |
-
-### Phase C · Manufacturing & URDF — 🔒 Starts when Phase B is 100% done · Mon Oct 26 → Sun Nov 8
-
-| Task | People (owner first) | Needed | Start | Deadline | Status |
-|---|---|---|---|---|---|
-| [Task 9: Chassis and mechanisms' manufacturing](Phase-C_manufacturing-and-urdf/09_manufacturing/) | _not assigned_ | — | Mon Oct 26 | **Sun Nov 8** | 🔒 Waiting |
-| [Task 10: CAD's URDF](Phase-C_manufacturing-and-urdf/10_cad-urdf/) | _not assigned_ | — | Mon Oct 26 | **Wed Nov 4** | 🔒 Waiting |
-
-### Phase D · After Mechanical — 🔒 Starts when Phase C is 100% done
-
-_Tasks will be added later._
-<!-- PLAN:END -->
-
-Earlier plans are kept for reference in [`archive/`](archive/).
+The [task portal](https://salehnassar.github.io/agv-task-portal/) contains the project task board. The `.github` folder contains existing portal automation.
