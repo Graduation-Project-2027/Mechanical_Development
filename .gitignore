@@ -6,3 +6,7 @@
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Local backups and scratch files, too big for GitHub
+CAD/_backup_*/
+CAD/_work/
